@@ -1,0 +1,3 @@
+[submodule "libs/string-utils"]
+	path = libs/string-utils
+	url = https://github.com/AnastasiiaVdovina/string-utils.git
