@@ -1,0 +1,24 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "Навчальний проєкт для роботи з віддаленим репозиторієм.\r Цей рядок додано з другого клону.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnastasiiaVdovina/git-practice-2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AnastasiiaVdovina/git-practice-2/issues"
+  },
+  "homepage": "https://github.com/AnastasiiaVdovina/git-practice-2#readme",
+  "devDependencies": {
+    "eslint": "^10.15.0"
+  }
+}
